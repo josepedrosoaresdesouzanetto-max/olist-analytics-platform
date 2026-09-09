@@ -1,6 +1,6 @@
 # Executive Summary
 
-Projeto independente de portfólio com o dataset público Olist. Execução `019e1e980c3f4363b2f5e964fc7478a4`.
+Projeto independente de portfólio com o dataset público Olist. Execução `504f66ac26ec459e8d5fd1a5448f0d81`.
 Escopo comercial: pedidos com status final `delivered`, pela data da compra. GMV soma preço dos itens, sem frete; não é receita da plataforma nem lucro.
 
 ## Key Findings
@@ -30,7 +30,7 @@ Avaliação é ordinal e opcional. Última resposta por pedido é uma convençã
 
 ## Limitations
 
-Período observado: 2016-09-04 a 2018-10-17. Dados históricos e anonimizados, com cobertura amostral de marketplaces. Não há custos completos, devoluções, comissões ou identificação civil. Não se estima lucro, desempenho atual, efeito causal nem retenção total. Comparações temporais usam janeiro/2017 a julho/2018 como janela conservadora; agosto/2018 e bordas continuam disponíveis, marcados fora das comparações. Não é prova de ausência de censura na janela escolhida.
+Período observado: 2016-09-04 a 2018-10-17. Dados históricos e anonimizados, com cobertura amostral de marketplaces. Não há custos completos, devoluções, comissões ou identificação civil. Não se estima lucro, desempenho atual, efeito causal nem retenção total. Comparações temporais usam fevereiro/2017 a julho/2018 como janela conservadora; agosto/2018 e bordas continuam disponíveis, marcados fora das comparações. Não é prova de ausência de censura na janela escolhida.
 
 Metas de Excel são `SYNTHETIC_BUSINESS_TARGET`: baseline mensal regional observado em 2017 × (1 + crescimento assumido de 10%). São cenário retrospectivo de portfólio para 2018, não metas reais nem previsão ex ante. Nenhuma conclusão ou recomendação acima usa atingimento dessas metas.
 

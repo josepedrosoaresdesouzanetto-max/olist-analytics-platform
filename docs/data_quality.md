@@ -1,22 +1,22 @@
-# Data quality operating contract
+# Contrato operacional de qualidade
 
-The executable rule catalog is [quality_checks.json](../config/quality_checks.json). Each rule names table, columns, dimension, severity, eligible population, failure predicate, interpretation and score inclusion. [Latest report](../reports/data_quality/quality_report.md) contains actual counts and rates; row-level evidence is generated in data/quarantine.
+O catálogo executável está em [quality_checks.json](../config/quality_checks.json). Cada regra define tabela, colunas, dimensão, severidade, população elegível, condição de falha, interpretação e inclusão no score. O [relatório calculado](../reports/data_quality/quality_report.md) traz contagens e taxas reais; a evidência por registro é gerada em data/quarantine.
 
-## Required distinctions
+## Distinções necessárias
 
-- Source file exact duplicates differ from duplicate business keys. Reused review_id across orders is valid at the observed composite grain. Geolocation has no declared unique key and repeated rows do not break the fact model.
-- Optional review comments are profiled as missing, not classified as failures of mandatory completeness.
-- Temporal ordering is checked only when both events exist. Carrier-before-approval is a diagnostic inconsistency requiring source semantics, not automatic evidence of an impossible shipment.
-- Financial reconciliation compares aggregated payments with item prices plus freight using exact decimals and R$ 0.01 tolerance. It does not compare payment with price alone and never multiplies by installments.
-- Category coverage retains an explicit unknown member and translation fallbacks. No dropped product or order.
-- Quarantine contains a copy of flagged staging records with source_row and JSON; it does not silently delete records from facts. The same row can have multiple issues.
+- Linhas totalmente repetidas são diferentes de chaves de negócio duplicadas. review_id pode se repetir entre pedidos; a chave observada é composta. Geolocalização não possui chave única declarada.
+- Comentários opcionais ausentes aparecem no profiling, sem falhar a completude obrigatória.
+- Ordenação temporal é verificada apenas quando ambos os eventos existem. Coleta anterior à aprovação registrada exige investigação da semântica da fonte, sem pressupor impossibilidade física.
+- Conciliação financeira compara pagamentos agregados com itens mais frete, usando decimal exato e tolerância de R$ 0,01. Nunca multiplica pagamentos por parcelas.
+- Categorias ausentes mantêm membro unknown e traduções ausentes preservam o português. Não há exclusão silenciosa de produto ou pedido.
+- Quarentena mantém cópia do registro staging com source_row e JSON. Uma linha pode falhar em mais de uma regra; contagens de problemas não representam registros únicos.
 
-## Score and severity
+## Score e severidade
 
-Completeness, validity, uniqueness, integrity and consistency each receive one equal weight. For a dimension, compute the mean of `1 - records_failed / records_checked` over eligible included rules; multiply by 100. Overall score is mean of the dimension scores. Rules with zero eligible rows and diagnostic rules are excluded. Equal weighting is a declared monitoring convention, not statistically inferred quality or a probability; show failures and severity next to the score. Version the catalog with Git before comparing runs under changed rules.
+Completude, validade, unicidade, integridade e consistência têm pesos iguais. Cada dimensão calcula a média de `1 - records_failed / records_checked` nas regras elegíveis incluídas, multiplicada por 100. O score geral é a média das cinco dimensões. Diagnósticos e regras sem população ficam de fora. Essa ponderação é uma convenção declarada de monitoramento, não uma estimativa estatística de qualidade. Mostrar sempre exceções e severidades ao lado do score e versionar mudanças no catálogo.
 
-CRITICAL: invalid core key, duplicate grain, orphan relationship or essential invalid monetary/domain value; blocks output transaction. HIGH: localized missing data that materially affects metrics. MEDIUM: anomalies to investigate with bounded analytical exclusions. LOW: auxiliary coverage or benign-grain diagnostics. No severity-dependent score weighting hides these distinctions.
+CRITICAL bloqueia a transação por risco a chave, grão, referência ou valor essencial. HIGH indica ausência localizada com impacto relevante. MEDIUM indica anomalia a investigar com exclusões analíticas explícitas. LOW representa cobertura auxiliar ou diagnóstico de granularidade. A severidade não altera pesos do score.
 
-`raw_null_rate` is missing cells / all raw cells including optional text. `raw_duplicate_rate` is excess fully duplicated rows / all raw rows; geolocation dominates this diagnostic. `duplicate_key_rate` counts rows affected by broken primary keys, not repeated nonkeys. `completeness_failure_rate` covers rule-observations and must not be relabeled raw null rate. Integrity score includes translation coverage as well as core parent checks; critical FK failures are displayed separately.
+`raw_null_rate` = células nulas / todas as células, incluindo texto opcional. `raw_duplicate_rate` = excesso de linhas idênticas / total de linhas; geolocalização domina esse diagnóstico. `duplicate_key_rate` mede linhas afetadas por quebra das chaves declaradas. `completeness_failure_rate` usa observações de regras e não equivale à taxa de células NULL. O score de integridade inclui cobertura de tradução além das FKs críticas.
 
-History records actual pipeline runs, often on unchanged source data; it does not imply historical improvement in Olist operations. Real-data tests are local; CI uses synthetic adversarial data to exercise gates without distributing the dataset.
+O histórico registra execuções reais, frequentemente sobre o mesmo snapshot; não representa melhoria operacional histórica da Olist. Testes com dados reais rodam localmente; CI usa fixtures sintéticas com corrupções deliberadas para exercitar as regras sem distribuir o dataset.

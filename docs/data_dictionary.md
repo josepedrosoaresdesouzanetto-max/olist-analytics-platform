@@ -4,7 +4,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_category_experience
 
-**Grão:** category_key, mínimo 30 pedidos. **Linhas nesta execução:** 63.
+**Grão:** category_key, mínimo 30 pedidos.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_cohorts
 
-**Grão:** cohort + age. **Linhas nesta execução:** 171.
+**Grão:** cohort + age.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_customer_segments
 
-**Grão:** customer_unique_id. **Linhas nesta execução:** 93358.
+**Grão:** customer_unique_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_cx_associations
 
-**Grão:** association. **Linhas nesta execução:** 3.
+**Grão:** association.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_cx_groups
 
-**Grão:** delivery_group. **Linhas nesta execução:** 3.
+**Grão:** delivery_group.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_month_coverage
 
-**Grão:** month. **Linhas nesta execução:** 26.
+**Grão:** month.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_outliers
 
-**Grão:** order_id com sinalização. **Linhas nesta execução:** 18124.
+**Grão:** order_id com sinalização.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_pareto
 
-**Grão:** seller_id. **Linhas nesta execução:** 2970.
+**Grão:** seller_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_payment_methods
 
-**Grão:** payment_type. **Linhas nesta execução:** 5.
+**Grão:** payment_type.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -123,7 +123,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## analysis_repeat_intervals
 
-**Grão:** order_id entregue. **Linhas nesta execução:** 96478.
+**Grão:** order_id entregue.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -134,7 +134,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## data_quality_issues
 
-**Grão:** run_id + check_name + source_row da tabela. **Linhas nesta execução:** 265756.
+**Grão:** run_id + check_name + source_row da tabela.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -147,7 +147,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## data_quality_results
 
-**Grão:** run_id + check_name. **Linhas nesta execução:** 72.
+**Grão:** run_id + check_name.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -166,7 +166,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## data_quality_summary
 
-**Grão:** run_id + dimension. **Linhas nesta execução:** 5.
+**Grão:** run_id + dimension.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -179,7 +179,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## dim_category
 
-**Grão:** category_key. **Linhas nesta execução:** 74.
+**Grão:** category_key.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -190,7 +190,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## dim_customer
 
-**Grão:** customer_id. **Linhas nesta execução:** 99441.
+**Grão:** customer_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -202,7 +202,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## dim_date
 
-**Grão:** data civil. **Linhas nesta execução:** 1827.
+**Grão:** data civil.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -221,7 +221,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## dim_geography
 
-**Grão:** state_code. **Linhas nesta execução:** 27.
+**Grão:** state_code.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -232,7 +232,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## dim_product
 
-**Grão:** product_id. **Linhas nesta execução:** 32951.
+**Grão:** product_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -248,7 +248,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## dim_seller
 
-**Grão:** seller_id. **Linhas nesta execução:** 3095.
+**Grão:** seller_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -259,7 +259,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## fact_order_items
 
-**Grão:** order_id + order_item_id. **Linhas nesta execução:** 112650.
+**Grão:** order_id + order_item_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -277,7 +277,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## fact_order_sellers
 
-**Grão:** order_id + seller_id. **Linhas nesta execução:** 100010.
+**Grão:** order_id + seller_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -295,7 +295,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## fact_orders
 
-**Grão:** order_id. **Linhas nesta execução:** 99441.
+**Grão:** order_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -333,7 +333,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## fact_payments
 
-**Grão:** order_id + payment_sequential. **Linhas nesta execução:** 103886.
+**Grão:** order_id + payment_sequential.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -348,7 +348,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## fact_reviews
 
-**Grão:** order_id + review_id. **Linhas nesta execução:** 99224.
+**Grão:** order_id + review_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -367,7 +367,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## fact_targets
 
-**Grão:** month + region + scenario_type. **Linhas nesta execução:** 60.
+**Grão:** month + region + scenario_type.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -382,7 +382,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_customer_experience
 
-**Grão:** order_id entregue. **Linhas nesta execução:** 96478.
+**Grão:** order_id entregue.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -401,7 +401,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_data_quality
 
-**Grão:** run_id atual. **Linhas nesta execução:** 1.
+**Grão:** run_id atual.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -418,7 +418,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_executive
 
-**Grão:** month. **Linhas nesta execução:** 26.
+**Grão:** month.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -443,7 +443,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_logistics
 
-**Grão:** month + state_code. **Linhas nesta execução:** 556.
+**Grão:** month + state_code.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -465,7 +465,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_sales
 
-**Grão:** month + category_key + state_code. **Linhas nesta execução:** 11672.
+**Grão:** month + category_key + state_code.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -479,7 +479,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_sellers
 
-**Grão:** seller_id. **Linhas nesta execução:** 2970.
+**Grão:** seller_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -500,7 +500,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## mart_targets
 
-**Grão:** month + region + scenario_type. **Linhas nesta execução:** 60.
+**Grão:** month + region + scenario_type.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -524,7 +524,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## pipeline_runs
 
-**Grão:** run_id. **Linhas nesta execução:** 4.
+**Grão:** run_id.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|
@@ -540,7 +540,7 @@ Gerado contra schemas DuckDB executados. `nullable` é a declaração física Du
 
 ## quality_history
 
-**Grão:** run_id + dimension. **Linhas nesta execução:** 10.
+**Grão:** run_id + dimension.
 
 | column | type | description | source | nullable | business_definition |
 |---|---|---|---|---|---|

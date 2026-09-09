@@ -1,0 +1,667 @@
+{
+  "run_id": "504f66ac26ec459e8d5fd1a5448f0d81",
+  "checks_executed": 132,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "check": "immutable_raw",
+      "passed": true,
+      "detail": "All nine files match the source manifest SHA-256 hashes"
+    },
+    {
+      "check": "schema_analysis_category_experience",
+      "passed": true,
+      "detail": "9 columns"
+    },
+    {
+      "check": "export_rows_analysis_category_experience",
+      "passed": true,
+      "detail": "(63, 63)"
+    },
+    {
+      "check": "powerquery_analysis_category_experience",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_cohorts",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_analysis_cohorts",
+      "passed": true,
+      "detail": "(171, 171)"
+    },
+    {
+      "check": "powerquery_analysis_cohorts",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_customer_segments",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_analysis_customer_segments",
+      "passed": true,
+      "detail": "(93358, 93358)"
+    },
+    {
+      "check": "powerquery_analysis_customer_segments",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_cx_associations",
+      "passed": true,
+      "detail": "3 columns"
+    },
+    {
+      "check": "export_rows_analysis_cx_associations",
+      "passed": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "check": "powerquery_analysis_cx_associations",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_cx_groups",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_analysis_cx_groups",
+      "passed": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "check": "powerquery_analysis_cx_groups",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_month_coverage",
+      "passed": true,
+      "detail": "5 columns"
+    },
+    {
+      "check": "export_rows_analysis_month_coverage",
+      "passed": true,
+      "detail": "(26, 26)"
+    },
+    {
+      "check": "powerquery_analysis_month_coverage",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_outliers",
+      "passed": true,
+      "detail": "10 columns"
+    },
+    {
+      "check": "export_rows_analysis_outliers",
+      "passed": true,
+      "detail": "(18124, 18124)"
+    },
+    {
+      "check": "powerquery_analysis_outliers",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_pareto",
+      "passed": true,
+      "detail": "5 columns"
+    },
+    {
+      "check": "export_rows_analysis_pareto",
+      "passed": true,
+      "detail": "(2970, 2970)"
+    },
+    {
+      "check": "powerquery_analysis_pareto",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_payment_methods",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_analysis_payment_methods",
+      "passed": true,
+      "detail": "(5, 5)"
+    },
+    {
+      "check": "powerquery_analysis_payment_methods",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_analysis_repeat_intervals",
+      "passed": true,
+      "detail": "4 columns"
+    },
+    {
+      "check": "export_rows_analysis_repeat_intervals",
+      "passed": true,
+      "detail": "(96478, 96478)"
+    },
+    {
+      "check": "powerquery_analysis_repeat_intervals",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_data_quality_issues",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_data_quality_issues",
+      "passed": true,
+      "detail": "(265756, 265756)"
+    },
+    {
+      "check": "schema_data_quality_results",
+      "passed": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "export_rows_data_quality_results",
+      "passed": true,
+      "detail": "(72, 72)"
+    },
+    {
+      "check": "powerquery_data_quality_results",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_data_quality_summary",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_data_quality_summary",
+      "passed": true,
+      "detail": "(5, 5)"
+    },
+    {
+      "check": "powerquery_data_quality_summary",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_dim_category",
+      "passed": true,
+      "detail": "4 columns"
+    },
+    {
+      "check": "export_rows_dim_category",
+      "passed": true,
+      "detail": "(74, 74)"
+    },
+    {
+      "check": "powerquery_dim_category",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_dim_customer",
+      "passed": true,
+      "detail": "5 columns"
+    },
+    {
+      "check": "export_rows_dim_customer",
+      "passed": true,
+      "detail": "(99441, 99441)"
+    },
+    {
+      "check": "powerquery_dim_customer",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_dim_date",
+      "passed": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "export_rows_dim_date",
+      "passed": true,
+      "detail": "(1827, 1827)"
+    },
+    {
+      "check": "powerquery_dim_date",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_dim_geography",
+      "passed": true,
+      "detail": "4 columns"
+    },
+    {
+      "check": "export_rows_dim_geography",
+      "passed": true,
+      "detail": "(27, 27)"
+    },
+    {
+      "check": "powerquery_dim_geography",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_dim_product",
+      "passed": true,
+      "detail": "9 columns"
+    },
+    {
+      "check": "export_rows_dim_product",
+      "passed": true,
+      "detail": "(32951, 32951)"
+    },
+    {
+      "check": "powerquery_dim_product",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_dim_seller",
+      "passed": true,
+      "detail": "4 columns"
+    },
+    {
+      "check": "export_rows_dim_seller",
+      "passed": true,
+      "detail": "(3095, 3095)"
+    },
+    {
+      "check": "powerquery_dim_seller",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_fact_order_items",
+      "passed": true,
+      "detail": "11 columns"
+    },
+    {
+      "check": "export_rows_fact_order_items",
+      "passed": true,
+      "detail": "(112650, 112650)"
+    },
+    {
+      "check": "powerquery_fact_order_items",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_fact_order_sellers",
+      "passed": true,
+      "detail": "11 columns"
+    },
+    {
+      "check": "export_rows_fact_order_sellers",
+      "passed": true,
+      "detail": "(100010, 100010)"
+    },
+    {
+      "check": "powerquery_fact_order_sellers",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_fact_orders",
+      "passed": true,
+      "detail": "31 columns"
+    },
+    {
+      "check": "export_rows_fact_orders",
+      "passed": true,
+      "detail": "(99441, 99441)"
+    },
+    {
+      "check": "powerquery_fact_orders",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_fact_payments",
+      "passed": true,
+      "detail": "8 columns"
+    },
+    {
+      "check": "export_rows_fact_payments",
+      "passed": true,
+      "detail": "(103886, 103886)"
+    },
+    {
+      "check": "powerquery_fact_payments",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_fact_reviews",
+      "passed": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "export_rows_fact_reviews",
+      "passed": true,
+      "detail": "(99224, 99224)"
+    },
+    {
+      "check": "powerquery_fact_reviews",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_fact_targets",
+      "passed": true,
+      "detail": "8 columns"
+    },
+    {
+      "check": "export_rows_fact_targets",
+      "passed": true,
+      "detail": "(60, 60)"
+    },
+    {
+      "check": "powerquery_fact_targets",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_customer_experience",
+      "passed": true,
+      "detail": "12 columns"
+    },
+    {
+      "check": "export_rows_mart_customer_experience",
+      "passed": true,
+      "detail": "(96478, 96478)"
+    },
+    {
+      "check": "powerquery_mart_customer_experience",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_data_quality",
+      "passed": true,
+      "detail": "10 columns"
+    },
+    {
+      "check": "export_rows_mart_data_quality",
+      "passed": true,
+      "detail": "(1, 1)"
+    },
+    {
+      "check": "powerquery_mart_data_quality",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_executive",
+      "passed": true,
+      "detail": "18 columns"
+    },
+    {
+      "check": "export_rows_mart_executive",
+      "passed": true,
+      "detail": "(26, 26)"
+    },
+    {
+      "check": "powerquery_mart_executive",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_logistics",
+      "passed": true,
+      "detail": "15 columns"
+    },
+    {
+      "check": "export_rows_mart_logistics",
+      "passed": true,
+      "detail": "(556, 556)"
+    },
+    {
+      "check": "powerquery_mart_logistics",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_sales",
+      "passed": true,
+      "detail": "7 columns"
+    },
+    {
+      "check": "export_rows_mart_sales",
+      "passed": true,
+      "detail": "(11672, 11672)"
+    },
+    {
+      "check": "powerquery_mart_sales",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_sellers",
+      "passed": true,
+      "detail": "14 columns"
+    },
+    {
+      "check": "export_rows_mart_sellers",
+      "passed": true,
+      "detail": "(2970, 2970)"
+    },
+    {
+      "check": "powerquery_mart_sellers",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_mart_targets",
+      "passed": true,
+      "detail": "17 columns"
+    },
+    {
+      "check": "export_rows_mart_targets",
+      "passed": true,
+      "detail": "(60, 60)"
+    },
+    {
+      "check": "powerquery_mart_targets",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_pipeline_runs",
+      "passed": true,
+      "detail": "9 columns"
+    },
+    {
+      "check": "export_rows_pipeline_runs",
+      "passed": true,
+      "detail": "(5, 5)"
+    },
+    {
+      "check": "powerquery_pipeline_runs",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "schema_quality_history",
+      "passed": true,
+      "detail": "6 columns"
+    },
+    {
+      "check": "export_rows_quality_history",
+      "passed": true,
+      "detail": "(15, 15)"
+    },
+    {
+      "check": "powerquery_quality_history",
+      "passed": true,
+      "detail": "M type mapping matches exported columns; native M execution remains external"
+    },
+    {
+      "check": "relationship_dim_date_fact_orders",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_customer_fact_orders",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_date_fact_order_items",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_customer_fact_order_items",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_date_fact_payments",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_customer_fact_payments",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_date_fact_reviews",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_customer_fact_reviews",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_date_fact_order_sellers",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_customer_fact_order_sellers",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_geography_dim_customer",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_category_dim_product",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_product_fact_order_items",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_seller_fact_order_items",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "relationship_dim_seller_fact_order_sellers",
+      "passed": true,
+      "detail": "Unique parent, 0 orphans"
+    },
+    {
+      "check": "dax_columns",
+      "passed": true,
+      "detail": "0 unresolved column references; static validation only"
+    },
+    {
+      "check": "quarantine_complete",
+      "passed": true,
+      "detail": "265756 rule-row observations, not unique source records"
+    },
+    {
+      "check": "latest_run_committed",
+      "passed": true,
+      "detail": "SUCCESS_WITH_WARNINGS"
+    },
+    {
+      "check": "gmv_mart_sales",
+      "passed": true,
+      "detail": "Exact DECIMAL equality with order-grain delivered GMV"
+    },
+    {
+      "check": "gmv_mart_sellers",
+      "passed": true,
+      "detail": "Exact DECIMAL equality with order-grain delivered GMV"
+    },
+    {
+      "check": "gmv_mart_executive",
+      "passed": true,
+      "detail": "Exact DECIMAL equality with order-grain delivered GMV"
+    },
+    {
+      "check": "scenario_coverage",
+      "passed": true,
+      "detail": "Rows / rejected baselines / invalid attainments: (60, 5, 0)"
+    },
+    {
+      "check": "synthetic_label",
+      "passed": true,
+      "detail": "Excel metadata explicitly excludes real Olist targets"
+    },
+    {
+      "check": "independent_controls",
+      "passed": true,
+      "detail": "10 CSV/Decimal versus DuckDB controls"
+    },
+    {
+      "check": "executed_notebook",
+      "passed": true,
+      "detail": "10 code cells with execution counts and no errors"
+    },
+    {
+      "check": "pytest",
+      "passed": true,
+      "detail": "36 tests, 0 skipped, 9.977 seconds"
+    },
+    {
+      "check": "git_exclusions",
+      "passed": true,
+      "detail": "0 forbidden paths tracked"
+    },
+    {
+      "check": "gitignore_contract",
+      "passed": true,
+      "detail": "Secrets, raw data, environments and generated database/exports ignored"
+    },
+    {
+      "check": "tracked_file_hygiene",
+      "passed": true,
+      "detail": "129 tracked files scanned; 0 findings; no credential values printed"
+    },
+    {
+      "check": "documentation_links",
+      "passed": true,
+      "detail": "0 broken local links: []"
+    }
+  ]
+}

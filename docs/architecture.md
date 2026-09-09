@@ -1,4 +1,4 @@
-# Architecture
+# Arquitetura
 
 ```mermaid
 flowchart TD
@@ -22,12 +22,12 @@ flowchart TD
   REPORT --> DEC[Business hypotheses and measured follow-up]
 ```
 
-## Runtime
+## Execução e tecnologias
 
-Python 3.11+ orchestrates immutable source validation, requests-based REST, openpyxl **reading**, and SQL transformations in DuckDB. Monetary values are `DECIMAL(18,2)`. CSV files are scanned by DuckDB, not loaded into pandas for production transformation. Parquet offers typed compressed exchange and quarantine storage without a separate pyarrow dependency. Pandas/matplotlib are development-only exploration/figure tools.
+Python 3.11+ coordena a validação de fontes imutáveis, REST com requests, **leitura** de Excel com openpyxl e transformações SQL no DuckDB. Valores monetários usam `DECIMAL(18,2)`. O DuckDB lê os CSVs diretamente; pandas e matplotlib são reservados à exploração e às figuras. Parquet mantém tipos e comprime exportações e quarentena, sem exigir pyarrow na produção.
 
-DuckDB is the single analytical engine. PostgreSQL/Docker were optional in the brief and are deliberately omitted: this local portfolio dataset does not need a server. Configuration uses standard-library TOML instead of YAML to avoid adding PyYAML. The repository must remain available when using the editable package; SQL/config live alongside the source.
+DuckDB é o único motor analítico. PostgreSQL/Docker eram opcionais e não foram adicionados porque o volume local não exige um servidor. A configuração usa TOML da biblioteca padrão em lugar de YAML para evitar uma dependência adicional. O pacote é instalado em modo editável; SQL e configurações permanecem no repositório.
 
-`database/analytics.duckdb` holds raw snapshots, staging, intermediates, dimensions, facts, marts and run history. Full refresh executes within one transaction. Failure rolls back analytical changes and preserves run logging. Successful exports are versioned by run_id; `data/processed/latest.json` is published after export and commit. Consumers select one complete run directory. Failed runs may leave forensic output folders but cannot replace the latest pointer.
+`database/analytics.duckdb` reúne snapshots raw, staging, intermediários, dimensões, fatos, marts e histórico. A atualização completa usa uma transação. Falhas antes do commit desfazem as alterações analíticas e preservam o registro da execução. Exportações recebem run_id e o ponteiro `data/processed/latest.json` só é atualizado depois de exportar e confirmar a transação. Cada importação consome uma pasta completa; pastas forenses de execuções malsucedidas não substituem o último snapshot publicado.
 
-No shared cloud service is deployed. One writer per warehouse; concurrent writes fail through DuckDB locking. Archival/retention of local run folders is manual and never deletes raw data automatically.
+Não há serviço em nuvem implantado. O warehouse admite um escritor por vez, protegido pelo bloqueio do DuckDB. Retenção de pastas locais é manual; dados brutos nunca são apagados automaticamente.

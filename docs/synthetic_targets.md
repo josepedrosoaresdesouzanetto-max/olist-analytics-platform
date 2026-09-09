@@ -1,33 +1,35 @@
-# Synthetic business targets: methodology and coverage
+# Metas sintéticas: metodologia e cobertura
 
 **source_type = SYNTHETIC_BUSINESS_TARGET; real_olist_target = false.**
 
-The workbook is an auxiliary corporate-style Excel input. It does not contain real Olist targets and is never used as evidence for real business performance.
+A planilha representa uma entrada corporativa auxiliar de Excel. Não contém metas reais da Olist e não é usada como evidência de desempenho real.
 
-## Baseline and assumption
+## Baseline e premissa
 
-For each buyer macroregion and each calendar month of 2017, sum item prices of orders whose final observed status is delivered, grouped by purchase month. Join buyer UF to the official IBGE macroregion. Exclude freight from this GMV baseline. The corresponding target month is the same calendar month in 2018.
+Para cada macroregião do comprador e mês civil de 2017, somar o preço dos itens dos pedidos cujo status final observado é delivered. A competência é o mês da compra; a UF do cliente é associada à macroregião oficial do IBGE. Frete não entra no GMV-base. O mês alvo é o mesmo mês civil de 2018.
 
 `target_gmv_brl = ROUND(baseline_gmv_brl × (1 + target_growth_pct), 2)`.
 
-The **10% growth** input is an illustrative, editable scenario assumption chosen to demonstrate planning integration. It is not statistically estimated, not a corporate commitment, not an Olist target, and not a forecast. `scenario_type = BASE_GROWTH_10PCT`. The Excel formula is visible in column F; growth inputs are in column E. Changing growth also requires a consistent scenario label. The model is retrospective because final delivery status was observed after purchases; it must not be represented as an ex ante forecast backtest.
+**Crescimento de 10% é uma premissa ilustrativa editável de cenário.** Não foi estimado estatisticamente, não é compromisso corporativo, meta da Olist ou previsão. `scenario_type = BASE_GROWTH_10PCT`. A fórmula fica visível na coluna F e a premissa de crescimento na E. Alterações da premissa devem manter identificação coerente do cenário.
 
-## Eligibility before attainment
+A comparação é retrospectiva, porque o status final de entrega foi observado depois das compras. Não apresentar esse cenário como um backtest de previsão ex ante.
 
-Every run recomputes historical coverage from facts in `analysis_month_coverage` and `mart_targets`:
+## Validação antes do atingimento
 
-1. Baseline month starts no earlier than the first observed purchase and ends no later than the last observed purchase.
-2. At least one purchase is observed on **every calendar day across the dataset**, not necessarily in every region. This conservative rule cannot distinguish missing data from a genuine day without sales; failures mean insufficient evidence of full coverage, not proven source corruption.
-3. The region has at least **30 delivered orders** that month. This is a transparent minimum-volume safeguard, consistent with seller comparison policy, not a guarantee of statistical precision.
-4. Workbook baseline equals the recomputed regional historical GMV exactly.
-5. Target month is within the conservative comparison window (February 2017 through July 2018, restricted to actual target rows in 2018). Months outside are excluded from attainment.
+Cada execução recalcula a cobertura em `analysis_month_coverage` e `mart_targets`:
 
-If a condition fails, the original baseline and target remain visible; `attainment_scenario` is NULL and the reason is exposed. January 2017 has purchase observations on **27 of 31 days**, so all five January 2018 regional scenario rows are excluded. Norte additionally has only **17 delivered orders** in its January baseline. The other **55 regional baselines** pass the stated baseline checks; this does not establish complete marketplace coverage. Current-year cutoff excludes August–December 2018 from attainment as well.
+1. O mês de baseline precisa iniciar depois ou na primeira compra observada e terminar antes ou na última compra observada.
+2. Deve existir ao menos uma compra em **cada dia civil no conjunto geral**, sem exigir compra diária em toda região. Esse critério conservador não distingue ausência de dados de um dia genuinamente sem vendas; sinaliza insuficiência de evidência de cobertura completa, não corrupção comprovada.
+3. A região deve ter pelo menos **30 pedidos entregues** no mês. É uma proteção explícita de volume, coerente com o piso de comparação de sellers, não garantia de precisão estatística.
+4. O baseline Excel deve reconciliar exatamente com o GMV regional recalculado.
+5. O mês alvo deve estar na janela conservadora de comparação: fevereiro/2017 a julho/2018, limitada aos meses de 2018 existentes na planilha.
 
-The `scenario_metadata` sheet documents methodology, purpose, 10% premise, false real-target flag, volume floor and all 60 baseline coverage rows. The analytical SQL recomputes coverage; the sheet is the reviewed source snapshot. Do not alter source labels to imply affiliation.
+Se uma condição falhar, baseline e meta permanecem visíveis; `attainment_scenario` é NULL e o motivo é exposto. Janeiro/2017 tem compras registradas em **27 de 31 dias**, excluindo os cinco cenários regionais de janeiro/2018. Norte também tem somente **17 entregas** no baseline de janeiro. Os outros **55 baselines** atendem aos critérios declarados, sem provar completude de todos os marketplaces. Agosto–dezembro/2018 também ficam fora do atingimento pelo corte do período alvo.
 
-## Lineage and refresh
+A aba `scenario_metadata` documenta método, finalidade, premissa, `real_olist_target=false`, piso de volume e as 60 verificações históricas. O SQL revalida a cobertura a cada execução; a planilha é o snapshot revisado da fonte auxiliar.
 
-Olist orders + items + customers + IBGE UFs → `scripts/target_baseline.py` → `target_baseline.json` → Excel historical inputs/formulas → `read_targets()` → `ext_targets` → `fact_targets` → coverage-validated `mart_targets` → isolated Power BI portfolio scenario panel.
+## Lineage e atualização
 
-Recompute historical inputs with `python scripts/target_baseline.py` after download. The checked-in workbook is the versioned business input; the pipeline reads it as supplied, never rewrites it. To change assumptions, edit Excel, recalculate/save, rerun pipeline and verify baseline/formula validation. Do not replace actual observed sales with simulated values. No report recommendation depends on the scenario panel.
+Pedidos + itens + clientes Olist + UFs IBGE → `scripts/target_baseline.py` → `target_baseline.json` → inputs/fórmulas Excel → `read_targets()` → `ext_targets` → `fact_targets` → `mart_targets` com cobertura validada → painel isolado de cenário no Power BI.
+
+Após o download, `python scripts/target_baseline.py` recalcula os inputs históricos. A planilha versionada é a entrada corporativa; o pipeline a lê e nunca a reescreve. Para mudar premissas, editar no Excel, recalcular/salvar, executar o pipeline e conferir validações. Nunca substituir vendas reais por números simulados. Nenhuma recomendação do relatório depende do atingimento sintético.

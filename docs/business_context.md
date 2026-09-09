@@ -1,9 +1,9 @@
-# Business context
+# Contexto de negócio
 
-Simulated audience: e-commerce commercial, operations, seller success and analytics leadership. The business needs comparable sales, delivery and satisfaction metrics across operational sources. This is an independent portfolio case using public historical data, not paid work for Olist.
+Público simulado: liderança comercial, operações, relacionamento com sellers e analytics de um e-commerce. O problema é acompanhar vendas, entrega e satisfação com definições comparáveis entre fontes operacionais. Trata-se de um projeto independente de portfólio com dados históricos públicos, sem vínculo empregatício ou contratação pela Olist.
 
-Decisions supported: which buyer regions and seller portfolios warrant logistics investigation; how commercial mix evolved; where missing categories or source reconciliation issues reduce interpretability. No recommendations about current operations can be inferred from a 2016–2018 extract.
+Decisões apoiadas: priorizar regiões e sellers para investigação logística, acompanhar mudanças do mix comercial e identificar onde categorias ausentes ou fontes financeiras divergentes limitam a interpretação. Um extrato de 2016–2018 não fundamenta recomendações sobre a operação atual.
 
-Commercial headline = delivered item GMV by purchase date. Operational order counts also retain canceled/unavailable/in-process orders. Approval means approval timestamp exists, not the tiny subset whose final snapshot status literally equals approved. No commission, complete cost base or margin is available.
+O indicador comercial principal é GMV de itens entregues, pela data da compra. O volume operacional preserva cancelados, indisponíveis e pedidos em andamento. Aprovação significa existência do timestamp de aprovação, não somente status final literal approved. Comissões, custos completos e margem não estão disponíveis.
 
-Excel scenarios demonstrate corporate planning inputs with explicit historical baselines. Scenario attainment is isolated from findings about observed business performance. Details in synthetic_targets.md.
+O Excel demonstra uma entrada de planejamento corporativo com baseline histórico explícito. Atingimento sintético fica separado das conclusões sobre desempenho observado. Consulte [metodologia dos cenários](synthetic_targets.md).

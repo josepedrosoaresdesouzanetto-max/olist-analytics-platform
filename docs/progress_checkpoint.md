@@ -1,4 +1,4 @@
-# Progress checkpoint
+# Checkpoint de progresso
 
 Checkpoint solicitado pelo usuário em 2026-09-09. Preservar este projeto e continuar a partir dele; não reiniciar nem descartar alterações válidas.
 
@@ -57,3 +57,15 @@ Não unir itens, pagamentos e reviews diretamente para somar valores. customer_u
 ## Próxima etapa
 
 Retomar os testes e a auditoria final, aproveitando integralmente o código já existente. O ambiente Python de execução desta sessão está em `work/venv`; no clone usar `python -m venv .venv` e `python -m pip install -e ".[dev]"`. Scripts de construção temporários estão em work, mas o pipeline de produção está completo em src/olist e sql. Não executar novamente os builders temporários antigos que poderiam sobrescrever as revisões aprovadas de metas e cobertura.
+
+## Atualização após retomada — 09/09/2026
+
+As seções anteriores registram o checkpoint histórico salvo no commit `176b8b9`. As pendências técnicas locais foram concluídas:
+
+- Regressões de precisão numérica, fallback de API e cobertura de baseline implementadas. **36 testes aprovados em 10,02 segundos**, Ruff aprovado e `pip check` sem incompatibilidades.
+- Pipeline completo reexecutado: `504f66ac26ec459e8d5fd1a5448f0d81`, 1.550.922 registros, 21,67 segundos, zero falha crítica. KPIs mantidos e dez reconciliações independentes aprovadas.
+- README principal e documentação de arquitetura, negócio, qualidade e cenário finalizados em português. Janela comparável fevereiro/2017–julho/2018 documentada.
+- Auditoria automatizada aprovada em 132 verificações: dados, exports, contratos Power Query, relacionamentos, referências DAX, metas, notebook, testes, links e higiene Git. Evidência e limites em [auditoria final](final_audit.md).
+- Preparação Power BI revisada; ranking DAX alinhado ao SQL. Validação nativa de M/DAX e construção do PBIX exigem Power BI Desktop, indisponível neste ambiente.
+
+Próxima etapa operacional: publicar os commits finais no remote já autorizado, acompanhar o GitHub Actions e registrar o resultado remoto. Não há necessidade de reiniciar pipeline ou reconstruir os artefatos válidos para essa publicação.

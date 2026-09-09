@@ -135,7 +135,7 @@ Seller Late Rate = DIVIDE(CALCULATE(COUNTROWS(fact_order_sellers), fact_order_se
 Seller Eligible = IF([Seller Orders] >= 30, 1, 0)
 
 Seller GMV Rank =
-IF([Seller Eligible] = 1, RANKX(FILTER(ALLSELECTED(dim_seller[seller_id]), [Seller Orders] >= 30), [Seller GMV], , DESC, Dense))
+IF([Seller Eligible] = 1, RANKX(FILTER(ALLSELECTED(dim_seller[seller_id]), [Seller Orders] >= 30), [Seller GMV], , DESC, Skip))
 ```
 
 Seller eligibility updates with the selected period. For CX ranking also require 30 nonmissing reviews and 30 eligible deliveries using equivalent COUNT measures. SQL operational flags are full-period screening rules (>15% late or <3.5 review) and are not a validated causal risk score. Do not use them as dynamic date-filtered ranks. Payments do not respond to category/seller without an explicit attribution policy; the payment panel has date, buyer geography and method filters only.

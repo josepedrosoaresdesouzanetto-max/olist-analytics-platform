@@ -1,6 +1,6 @@
 # Data Quality Report
 
-Run `019e1e980c3f4363b2f5e964fc7478a4`. 9 fontes CSV, 1,550,922 registros brutos.
+Run `504f66ac26ec459e8d5fd1a5448f0d81`. 9 fontes CSV, 1,550,922 registros brutos.
 Grãos: pedido; item/pedido; sequência de pagamento/pedido; review/pedido; cliente de pedido; produto; seller; tradução. Geolocalização contém observações sem chave única declarada.
 
 ## Score e denominadores
@@ -30,7 +30,7 @@ Score = média simples dos cinco scores de dimensão. Cada dimensão = 100 × m�
 | orders_missing_payments | completeness | HIGH | 96478 | 1 | 0.0000 | Delivered order has no payment record; retain missing amount as NULL. |
 
 ## Impacto e decisão
-CRITICAL bloqueia a transação por risco às chaves, joins ou valores essenciais. HIGH indica risco relevante localizado. MEDIUM solicita investigação da semântica/consistência. LOW indica cobertura auxiliar ou diagnóstico sem efeito sobre o grão principal. Nenhum registro é apagado. Falhas estão em `data/quarantine/019e1e980c3f4363b2f5e964fc7478a4/issues.parquet`, com regra e JSON da staging. Número de falhas soma observações por regra, não pessoas ou registros únicos.
+CRITICAL bloqueia a transação por risco às chaves, joins ou valores essenciais. HIGH indica risco relevante localizado. MEDIUM solicita investigação da semântica/consistência. LOW indica cobertura auxiliar ou diagnóstico sem efeito sobre o grão principal. Nenhum registro é apagado. Falhas estão em `data/quarantine/504f66ac26ec459e8d5fd1a5448f0d81/issues.parquet`, com regra e JSON da staging. Número de falhas soma observações por regra, não pessoas ou registros únicos.
 
 Inversões de eventos não comprovam erro físico: confirmação sistêmica pode ser posterior à coleta. Intervalos finais inválidos viram NULL; SLA exige entrega válida. Categoria ausente vira unknown; tradução ausente preserva português. Comentários opcionais vazios aparecem no profiling e não falham completude obrigatória. Causa raiz financeira não é identificável a partir dos CSVs; pagamentos são conciliados por pedido com itens mais frete e tolerância de R$ 0,01, sem multiplicar parcelas.
 

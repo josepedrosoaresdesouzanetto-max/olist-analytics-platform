@@ -1,4 +1,5 @@
 """Official download with immutable raw files and SHA-256 source contract."""
+
 import hashlib
 import io
 import json
@@ -10,9 +11,11 @@ import requests
 
 SOURCE = "https://www.kaggle.com/api/v1/datasets/download/olistbr/brazilian-ecommerce"
 
+
 def sha256(path: Path) -> str:
     with path.open("rb") as handle:
         return hashlib.file_digest(handle, "sha256").hexdigest()
+
 
 def download(root: Path) -> None:
     contracts = json.loads((root / "config/schemas.json").read_text(encoding="utf-8"))
@@ -26,7 +29,9 @@ def download(root: Path) -> None:
         return
     response = requests.get(SOURCE, timeout=(15, 180))
     if response.status_code in (401, 403):
-        raise RuntimeError("Kaggle authentication required. Use authorized kaggle datasets download -d olistbr/brazilian-ecommerce, extract to data/raw and run olist register-source --source <official source URL>.")
+        raise RuntimeError(
+            "Kaggle authentication required. Use authorized kaggle datasets download -d olistbr/brazilian-ecommerce, extract to data/raw and run olist register-source --source <official source URL>."
+        )
     response.raise_for_status()
     if not response.content.startswith(b"PK"):
         raise ValueError("Kaggle returned a non-ZIP response; no raw data written")
@@ -44,19 +49,34 @@ def download(root: Path) -> None:
                     handle.write(archive.read(entry))
     register_source(root, SOURCE)
 
+
 def register_source(root: Path, source: str) -> None:
     target = root / "data/source_manifest.json"
     if target.exists():
         verify_manifest(root)
         return
     contracts = json.loads((root / "config/schemas.json").read_text(encoding="utf-8"))
-    files = {s["file"]: {"sha256": sha256(root / "data/raw" / s["file"]),
-             "bytes": (root / "data/raw" / s["file"]).stat().st_size} for s in contracts.values()}
-    target.write_text(json.dumps({"source": source, "retrieved_at": datetime.now(timezone.utc).isoformat(), "files": files}, indent=2), encoding="utf-8")
+    files = {
+        s["file"]: {
+            "sha256": sha256(root / "data/raw" / s["file"]),
+            "bytes": (root / "data/raw" / s["file"]).stat().st_size,
+        }
+        for s in contracts.values()
+    }
+    target.write_text(
+        json.dumps(
+            {"source": source, "retrieved_at": datetime.now(timezone.utc).isoformat(), "files": files},
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+
 
 def verify_manifest(root: Path) -> None:
     manifest = json.loads((root / "data/source_manifest.json").read_text(encoding="utf-8"))
-    expected = {s["file"] for s in json.loads((root / "config/schemas.json").read_text(encoding="utf-8")).values()}
+    expected = {
+        s["file"] for s in json.loads((root / "config/schemas.json").read_text(encoding="utf-8")).values()
+    }
     if set(manifest["files"]) != expected:
         raise ValueError("Source manifest file set does not match schema contracts")
     for name, meta in manifest["files"].items():

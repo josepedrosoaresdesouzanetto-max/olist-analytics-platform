@@ -1,0 +1,122 @@
+[
+  {
+    "one_table": "dim_date",
+    "one_column": "date",
+    "many_table": "fact_orders",
+    "many_column": "purchase_date",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_customer",
+    "one_column": "customer_id",
+    "many_table": "fact_orders",
+    "many_column": "customer_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_date",
+    "one_column": "date",
+    "many_table": "fact_order_items",
+    "many_column": "purchase_date",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_customer",
+    "one_column": "customer_id",
+    "many_table": "fact_order_items",
+    "many_column": "customer_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_date",
+    "one_column": "date",
+    "many_table": "fact_payments",
+    "many_column": "purchase_date",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_customer",
+    "one_column": "customer_id",
+    "many_table": "fact_payments",
+    "many_column": "customer_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_date",
+    "one_column": "date",
+    "many_table": "fact_reviews",
+    "many_column": "purchase_date",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_customer",
+    "one_column": "customer_id",
+    "many_table": "fact_reviews",
+    "many_column": "customer_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_date",
+    "one_column": "date",
+    "many_table": "fact_order_sellers",
+    "many_column": "purchase_date",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_customer",
+    "one_column": "customer_id",
+    "many_table": "fact_order_sellers",
+    "many_column": "customer_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_geography",
+    "one_column": "state_code",
+    "many_table": "dim_customer",
+    "many_column": "state_code",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_category",
+    "one_column": "category_key",
+    "many_table": "dim_product",
+    "many_column": "category_key",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_product",
+    "one_column": "product_id",
+    "many_table": "fact_order_items",
+    "many_column": "product_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_seller",
+    "one_column": "seller_id",
+    "many_table": "fact_order_items",
+    "many_column": "seller_id",
+    "active": true,
+    "filter_direction": "single"
+  },
+  {
+    "one_table": "dim_seller",
+    "one_column": "seller_id",
+    "many_table": "fact_order_sellers",
+    "many_column": "seller_id",
+    "active": true,
+    "filter_direction": "single"
+  }
+]

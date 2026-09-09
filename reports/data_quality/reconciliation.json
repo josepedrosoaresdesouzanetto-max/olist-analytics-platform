@@ -1,0 +1,62 @@
+[
+  {
+    "metric": "orders",
+    "python_raw": "99441",
+    "duckdb_model": "99441",
+    "passed": true
+  },
+  {
+    "metric": "customers",
+    "python_raw": "99441",
+    "duckdb_model": "99441",
+    "passed": true
+  },
+  {
+    "metric": "unique_customers",
+    "python_raw": "96096",
+    "duckdb_model": "96096",
+    "passed": true
+  },
+  {
+    "metric": "order_items",
+    "python_raw": "112650",
+    "duckdb_model": "112650",
+    "passed": true
+  },
+  {
+    "metric": "item_value_all_statuses",
+    "python_raw": "13591643.70",
+    "duckdb_model": "13591643.70",
+    "passed": true
+  },
+  {
+    "metric": "gmv_delivered",
+    "python_raw": "13221498.11",
+    "duckdb_model": "13221498.11",
+    "passed": true
+  },
+  {
+    "metric": "freight_all_statuses",
+    "python_raw": "2251909.54",
+    "duckdb_model": "2251909.54",
+    "passed": true
+  },
+  {
+    "metric": "payment_records",
+    "python_raw": "103886",
+    "duckdb_model": "103886",
+    "passed": true
+  },
+  {
+    "metric": "payments",
+    "python_raw": "16008872.12",
+    "duckdb_model": "16008872.12",
+    "passed": true
+  },
+  {
+    "metric": "reviews",
+    "python_raw": "99224",
+    "duckdb_model": "99224",
+    "passed": true
+  }
+]

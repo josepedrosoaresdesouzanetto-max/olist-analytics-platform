@@ -1,0 +1,8 @@
+{
+  "run_id": "019e1e980c3f4363b2f5e964fc7478a4",
+  "status": "SUCCESS_WITH_WARNINGS",
+  "raw_rows": 1550922,
+  "checks": 72,
+  "checks_failed": 11,
+  "duration_seconds": 18.151534000000083
+}

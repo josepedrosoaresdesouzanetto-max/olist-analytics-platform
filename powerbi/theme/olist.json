@@ -1,0 +1,31 @@
+{
+  "name": "Olist Analytics Portfolio",
+  "dataColors": [
+    "#2764B5",
+    "#D08039",
+    "#638D80",
+    "#7E6CB0",
+    "#516273",
+    "#A7BBCB"
+  ],
+  "background": "#F7F9FC",
+  "foreground": "#183153",
+  "tableAccent": "#2764B5",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#183153"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#263B53"
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 28,
+      "color": "#183153"
+    }
+  }
+}

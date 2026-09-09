@@ -1,4 +1,4 @@
-# Data dictionary
+# Dicionário de dados
 
 Gerado contra schemas DuckDB executados. `nullable` é a declaração física DuckDB (CTAS permissivo), não a ausência de contrato: chaves são impostas pelas regras de qualidade e auditadas nos testes. `description` descreve o campo; `business_definition` informa aplicação no grão da tabela; source aponta à transformação executável. Camadas raw/staging seguem config/schemas.json e o profiling.
 

@@ -68,4 +68,8 @@ As seções anteriores registram o checkpoint histórico salvo no commit `176b8b
 - Auditoria automatizada aprovada em 132 verificações: dados, exports, contratos Power Query, relacionamentos, referências DAX, metas, notebook, testes, links e higiene Git. Evidência e limites em [auditoria final](final_audit.md).
 - Preparação Power BI revisada; ranking DAX alinhado ao SQL. Validação nativa de M/DAX e construção do PBIX exigem Power BI Desktop, indisponível neste ambiente.
 
-Próxima etapa operacional: publicar os commits finais no remote já autorizado, acompanhar o GitHub Actions e registrar o resultado remoto. Não há necessidade de reiniciar pipeline ou reconstruir os artefatos válidos para essa publicação.
+Publicação concluída no repositório público autorizado, branch `main`. A execução [34407724789 do GitHub Actions](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/runs/34407724789), correspondente ao commit `4a8a7dc`, passou em Python 3.11 e 3.13: **23 testes aprovados e 13 pulados em cada ambiente**, mais lint aprovado. Os 13 testes dependentes do warehouse real passaram localmente como parte da suíte de 36. O acesso público retornou HTTP 200 sem autenticação.
+
+O case de portfólio e o guia de montagem Power BI foram traduzidos para português, mantendo nomes técnicos, fórmulas e resultados. O encerramento inclui um commit documental e verificação do CI desse último estado. Todos os arquivos válidos permanecem salvos no workspace; arquivos brutos e banco permanecem locais e fora do Git.
+
+**Pendência externa:** abrir Power BI Desktop, seguir o guia, executar M/DAX, reconciliar cartões/filtros e salvar o PBIX. Não há outra pendência técnica conhecida após a auditoria. A próxima etapa de uso do portfólio é essa montagem nativa ou a apresentação dos artefatos já disponíveis; não reiniciar nem reconstruir o projeto.

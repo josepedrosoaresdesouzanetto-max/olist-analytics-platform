@@ -35,7 +35,7 @@ O score 99,9148/100 é uma média documentada de aprovação de regras, não uma
 
 O `.gitignore` exclui CSVs brutos, banco DuckDB, exports volumosos, quarentena, logs, ambientes e credenciais. A inspeção automatizada dos arquivos versionados não encontrou tokens nos padrões verificados nem arquivos acima de 10 MB. Isso descreve o alcance da inspeção, sem prometer detecção universal de secrets.
 
-O workflow versionado executa lint e fixtures em Python 3.11 e 3.13. Testes dependentes do warehouse real são executados localmente e pulados explicitamente no CI. A situação das execuções remotas pode ser consultada no [GitHub Actions](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml).
+O workflow versionado executa lint e fixtures em Python 3.11 e 3.13. A [execução 34407724789](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/runs/34407724789), do commit `4a8a7dc`, terminou com sucesso nos dois ambientes: **23 testes aprovados e 13 pulados por ambiente**, além de lint aprovado. Os 13 testes dependentes do warehouse real passaram localmente. O repositório está público e seu acesso sem autenticação retornou HTTP 200. Execuções de commits posteriores ficam registradas no [GitHub Actions](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml).
 
 A preparação Power BI foi auditada quanto a contratos e referências. **A execução nativa de M/DAX e a montagem do PBIX permanecem pendentes exclusivamente da disponibilidade de Power BI Desktop.** A figura publicada foi calculada com Python. O [guia Power BI](powerbi_guide.md) documenta importação, relacionamentos, medidas, páginas e verificações finais no Desktop.
 

@@ -1,4 +1,4 @@
-# Technical interview guide
+# Guia de entrevista técnica
 
 Respostas descrevem a implementação real e seus limites. Números detalhados são verificáveis nos relatórios executados.
 

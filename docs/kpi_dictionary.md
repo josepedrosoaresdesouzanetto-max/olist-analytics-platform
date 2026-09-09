@@ -1,4 +1,4 @@
-# KPI dictionary
+# Dicionário de KPIs
 
 Regras globais: BRL nominais históricos, sem inflação; compra em relógio local sem timezone inferido. Divisões usam NULL/BLANK quando denominador zero. Grãos de métricas distintas não devem ser somados em dimensões sobrepostas. Metas sintéticas não fundamentam nenhuma conclusão real.
 

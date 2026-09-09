@@ -1,4 +1,4 @@
-# Project description for CV / LinkedIn
+# Descrição do projeto para currículo e LinkedIn
 
 ## Versão curta
 Projeto independente de Analytics Engineering e BI com Python, SQL e DuckDB sobre dados públicos de e-commerce. Pipeline ETL com Data Quality, REST API, Excel, modelo dimensional e camada preparada para Power BI/DAX.

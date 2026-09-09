@@ -1,25 +1,25 @@
-# Olist Analytics Platform — independent portfolio case
+# Olist Analytics Platform — case independente de portfólio
 
-## Problem
-Operational e-commerce files have different grains, optional events and inconsistent financial/quality signals. Naive joins inflate commercial metrics and undermine decisions.
+## Problema
+Arquivos operacionais de e-commerce têm granularidades diferentes, eventos opcionais e divergências financeiras e de qualidade. Joins sem controle de granularidade podem inflar métricas comerciais e comprometer decisões.
 
-## My Role
-Independent portfolio implementation spanning Analytics Engineering, Data Analysis, Data Quality and BI preparation. This does not represent employment or a client engagement with Olist.
+## Minha atuação
+Implementação independente de portfólio envolvendo Analytics Engineering, análise de dados, Data Quality e preparação de BI. Não representa vínculo empregatício nem prestação de serviços para a Olist.
 
-## Solution and Architecture
-Python ingestion and strict schema validation → immutable raw → typed DuckDB staging → 72 quality checks → dimensional facts → marts → reconciled metrics and Power BI import package. IBGE adds macroregions; Excel contributes a documented synthetic planning scenario based on historical data.
+## Solução e arquitetura
+Ingestão Python e validação estrita de schemas → raw imutável → staging tipada no DuckDB → 72 regras de qualidade → fatos dimensionais → marts → métricas reconciliadas e pacote de importação Power BI. O IBGE acrescenta macroregiões; o Excel representa uma entrada corporativa de planejamento, com cenário sintético documentado e baseado no histórico.
 
-## Key Challenges
-Avoid item/payment/review fan-out, distinguish customer identities, select one review per order, handle valid source sparsity and exclude partial historical baselines from scenario attainment without losing source records.
+## Principais desafios
+Evitar multiplicação de linhas entre itens, pagamentos e reviews; distinguir as identidades de cliente; selecionar uma avaliação por pedido; interpretar ausências legítimas; excluir baselines históricos parciais do atingimento de cenário, preservando os registros originais.
 
-## What I Built
-Reusable scripts, SQL layers, independent Decimal reconciliation, quarantine, transaction rollback, idempotent refresh, run observability, CI tests, a dictionary and decision log, six-page BI specification, DAX, theme and typed import queries.
+## O que foi construído
+Scripts reutilizáveis, camadas SQL, reconciliação independente com Decimal, quarentena, rollback transacional, atualização idempotente, observabilidade de execuções, testes e CI, dicionários, registro de decisões, especificação de seis páginas de BI, DAX, tema e consultas de importação tipadas.
 
-## Technologies
-Python, SQL, DuckDB, REST API, Excel, CSV, Parquet, pytest, GitHub Actions, dimensional modeling, Power Query and DAX. Power BI Desktop visualization is specified for local construction; a native PBIX is not claimed.
+## Tecnologias
+Python, SQL, DuckDB, API REST, Excel, CSV, Parquet, pytest, GitHub Actions, modelagem dimensional, Power Query e DAX. A visualização no Power BI Desktop está especificada para montagem local; a entrega não contém PBIX nativo.
 
-## Results and Business Insights
-Executed data contains 99,441 orders and R$ 13,221,498.11 delivered item GMV. 93.23% of eligible delivered orders arrived on time under the calendar-date rule. Late deliveries have lower observed reviews; this is association, not causal evidence. Detailed executed figures and recommendations: [executive report](../reports/business/executive_summary.md).
+## Resultados e insights de negócio
+Os dados processados contêm 99.441 pedidos e R$ 13.221.498,11 de GMV de itens entregues. Entre as entregas elegíveis, 93,23% chegaram no prazo segundo a regra de data civil. Entregas atrasadas apresentam avaliações menores; a associação não comprova causalidade. Números, denominadores e recomendações estão no [relatório executivo](../reports/business/executive_summary.md).
 
-## What I Learned
-Grain and denominator design matter more than chart volume. Source anomalies need documented interpretation, exact decimal arithmetic changes reconciliation counts, and a high average DQ score never replaces critical exceptions. Planning scenarios need explicit coverage checks and must remain distinct from facts about historical business performance.
+## Aprendizados
+Definir granularidade e denominadores é essencial para indicadores confiáveis. Anomalias exigem interpretação documentada; aritmética decimal exata muda a contagem de divergências financeiras; um score médio alto não dispensa a investigação de exceções críticas. Cenários de planejamento precisam de cobertura validada e identificação explícita. O crescimento de 10% é uma premissa de portfólio, sem representar metas reais da Olist.

@@ -11,7 +11,7 @@ def stage(connection, root: Path) -> tuple[list[dict], int]:
     total = 0
     for table, contract in schemas.items():
         path = root / "data/raw" / contract["file"]
-        with path.open(encoding="utf-8", errors="strict", newline="") as handle:
+        with path.open(encoding="utf-8-sig", errors="strict", newline="") as handle:
             reader = csv.reader(handle)
             header = next(reader, None)
             if header != list(contract["columns"]):
@@ -23,7 +23,7 @@ def stage(connection, root: Path) -> tuple[list[dict], int]:
         nulls = {}
         expressions = []
         for column, dtype in contract["columns"].items():
-            value = f'nullif(trim("{column}"), '')'
+            value = f"nullif(trim(\"{column}\"), '')"
             nulls[column] = connection.execute(f"SELECT count(*) FILTER (WHERE {value} IS NULL) FROM raw_{table}").fetchone()[0]
             if dtype != "VARCHAR":
                 invalid = connection.execute(f"SELECT count(*) FROM raw_{table} WHERE {value} IS NOT NULL AND try_cast({value} AS {dtype}) IS NULL").fetchone()[0]

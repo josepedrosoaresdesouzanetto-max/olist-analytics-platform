@@ -1,0 +1,482 @@
+[
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 41,
+    "global_observed_days": 27,
+    "calendar_days": 31,
+    "coverage_sufficient": false
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Nordeste",
+    "baseline_orders": 67,
+    "global_observed_days": 27,
+    "calendar_days": 31,
+    "coverage_sufficient": false
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Norte",
+    "baseline_orders": 17,
+    "global_observed_days": 27,
+    "calendar_days": 31,
+    "coverage_sufficient": false
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Sudeste",
+    "baseline_orders": 485,
+    "global_observed_days": 27,
+    "calendar_days": 31,
+    "coverage_sufficient": false
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Sul",
+    "baseline_orders": 140,
+    "global_observed_days": 27,
+    "calendar_days": 31,
+    "coverage_sufficient": false
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 73,
+    "global_observed_days": 28,
+    "calendar_days": 28,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Nordeste",
+    "baseline_orders": 155,
+    "global_observed_days": 28,
+    "calendar_days": 28,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Norte",
+    "baseline_orders": 55,
+    "global_observed_days": 28,
+    "calendar_days": 28,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Sudeste",
+    "baseline_orders": 1103,
+    "global_observed_days": 28,
+    "calendar_days": 28,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Sul",
+    "baseline_orders": 267,
+    "global_observed_days": 28,
+    "calendar_days": 28,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 136,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Nordeste",
+    "baseline_orders": 245,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Norte",
+    "baseline_orders": 70,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Sudeste",
+    "baseline_orders": 1726,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Sul",
+    "baseline_orders": 369,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 112,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Nordeste",
+    "baseline_orders": 262,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Norte",
+    "baseline_orders": 76,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Sudeste",
+    "baseline_orders": 1509,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Sul",
+    "baseline_orders": 344,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 206,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Nordeste",
+    "baseline_orders": 369,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Norte",
+    "baseline_orders": 82,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Sudeste",
+    "baseline_orders": 2331,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Sul",
+    "baseline_orders": 558,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 193,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Nordeste",
+    "baseline_orders": 269,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Norte",
+    "baseline_orders": 64,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Sudeste",
+    "baseline_orders": 2118,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Sul",
+    "baseline_orders": 491,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 213,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Nordeste",
+    "baseline_orders": 405,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Norte",
+    "baseline_orders": 59,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Sudeste",
+    "baseline_orders": 2606,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Sul",
+    "baseline_orders": 589,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 234,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Nordeste",
+    "baseline_orders": 438,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Norte",
+    "baseline_orders": 98,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Sudeste",
+    "baseline_orders": 2755,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Sul",
+    "baseline_orders": 668,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 244,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Nordeste",
+    "baseline_orders": 461,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Norte",
+    "baseline_orders": 90,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Sudeste",
+    "baseline_orders": 2753,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Sul",
+    "baseline_orders": 602,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 281,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Nordeste",
+    "baseline_orders": 470,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Norte",
+    "baseline_orders": 92,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Sudeste",
+    "baseline_orders": 3019,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Sul",
+    "baseline_orders": 616,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 427,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Nordeste",
+    "baseline_orders": 675,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Norte",
+    "baseline_orders": 124,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Sudeste",
+    "baseline_orders": 5001,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Sul",
+    "baseline_orders": 1062,
+    "global_observed_days": 30,
+    "calendar_days": 30,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Centro-Oeste",
+    "baseline_orders": 337,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Nordeste",
+    "baseline_orders": 530,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Norte",
+    "baseline_orders": 98,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Sudeste",
+    "baseline_orders": 3818,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Sul",
+    "baseline_orders": 730,
+    "global_observed_days": 31,
+    "calendar_days": 31,
+    "coverage_sufficient": true
+  }
+]

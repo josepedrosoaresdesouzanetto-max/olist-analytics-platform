@@ -1,0 +1,164 @@
+[
+  {
+    "state_code": "AC",
+    "state_name": "Acre",
+    "ibge_id": 12,
+    "region": "Norte"
+  },
+  {
+    "state_code": "AL",
+    "state_name": "Alagoas",
+    "ibge_id": 27,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "AM",
+    "state_name": "Amazonas",
+    "ibge_id": 13,
+    "region": "Norte"
+  },
+  {
+    "state_code": "AP",
+    "state_name": "Amapá",
+    "ibge_id": 16,
+    "region": "Norte"
+  },
+  {
+    "state_code": "BA",
+    "state_name": "Bahia",
+    "ibge_id": 29,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "CE",
+    "state_name": "Ceará",
+    "ibge_id": 23,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "DF",
+    "state_name": "Distrito Federal",
+    "ibge_id": 53,
+    "region": "Centro-Oeste"
+  },
+  {
+    "state_code": "ES",
+    "state_name": "Espírito Santo",
+    "ibge_id": 32,
+    "region": "Sudeste"
+  },
+  {
+    "state_code": "GO",
+    "state_name": "Goiás",
+    "ibge_id": 52,
+    "region": "Centro-Oeste"
+  },
+  {
+    "state_code": "MA",
+    "state_name": "Maranhão",
+    "ibge_id": 21,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "MG",
+    "state_name": "Minas Gerais",
+    "ibge_id": 31,
+    "region": "Sudeste"
+  },
+  {
+    "state_code": "MS",
+    "state_name": "Mato Grosso do Sul",
+    "ibge_id": 50,
+    "region": "Centro-Oeste"
+  },
+  {
+    "state_code": "MT",
+    "state_name": "Mato Grosso",
+    "ibge_id": 51,
+    "region": "Centro-Oeste"
+  },
+  {
+    "state_code": "PA",
+    "state_name": "Pará",
+    "ibge_id": 15,
+    "region": "Norte"
+  },
+  {
+    "state_code": "PB",
+    "state_name": "Paraíba",
+    "ibge_id": 25,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "PE",
+    "state_name": "Pernambuco",
+    "ibge_id": 26,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "PI",
+    "state_name": "Piauí",
+    "ibge_id": 22,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "PR",
+    "state_name": "Paraná",
+    "ibge_id": 41,
+    "region": "Sul"
+  },
+  {
+    "state_code": "RJ",
+    "state_name": "Rio de Janeiro",
+    "ibge_id": 33,
+    "region": "Sudeste"
+  },
+  {
+    "state_code": "RN",
+    "state_name": "Rio Grande do Norte",
+    "ibge_id": 24,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "RO",
+    "state_name": "Rondônia",
+    "ibge_id": 11,
+    "region": "Norte"
+  },
+  {
+    "state_code": "RR",
+    "state_name": "Roraima",
+    "ibge_id": 14,
+    "region": "Norte"
+  },
+  {
+    "state_code": "RS",
+    "state_name": "Rio Grande do Sul",
+    "ibge_id": 43,
+    "region": "Sul"
+  },
+  {
+    "state_code": "SC",
+    "state_name": "Santa Catarina",
+    "ibge_id": 42,
+    "region": "Sul"
+  },
+  {
+    "state_code": "SE",
+    "state_name": "Sergipe",
+    "ibge_id": 28,
+    "region": "Nordeste"
+  },
+  {
+    "state_code": "SP",
+    "state_name": "São Paulo",
+    "ibge_id": 35,
+    "region": "Sudeste"
+  },
+  {
+    "state_code": "TO",
+    "state_name": "Tocantins",
+    "ibge_id": 17,
+    "region": "Norte"
+  }
+]

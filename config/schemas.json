@@ -92,7 +92,7 @@
   "category_translation": {
     "file": "product_category_name_translation.csv",
     "columns": {
-      "\ufeffproduct_category_name": "VARCHAR",
+      "product_category_name": "VARCHAR",
       "product_category_name_english": "VARCHAR"
     }
   }

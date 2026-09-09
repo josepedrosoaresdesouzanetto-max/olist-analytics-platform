@@ -6,3 +6,5 @@ api_cache_days = 30
 # Conservative comparable purchase cohorts. Later months are partial/censored.
 comparable_start = "2017-01-01"
 comparable_end = "2018-07-31"
+
+baseline_min_orders = 30

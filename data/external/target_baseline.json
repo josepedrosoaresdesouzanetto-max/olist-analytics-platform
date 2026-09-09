@@ -1,0 +1,302 @@
+[
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "7856.86"
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "10573.38"
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "3160.05"
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "68232.89"
+  },
+  {
+    "baseline_month": "2017-01-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "21975.18"
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "22606.06"
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "22556.30"
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "13768.39"
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "136355.25"
+  },
+  {
+    "baseline_month": "2017-02-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "38937.40"
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "23908.07"
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "40421.45"
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "11823.45"
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "230874.83"
+  },
+  {
+    "baseline_month": "2017-03-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "52171.05"
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "18005.72"
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "43793.39"
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "10510.70"
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "225045.97"
+  },
+  {
+    "baseline_month": "2017-04-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "43313.90"
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "33832.12"
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "58460.57"
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "12594.19"
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "303725.72"
+  },
+  {
+    "baseline_month": "2017-05-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "80725.65"
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "25072.75"
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "48226.84"
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "12164.45"
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "278911.78"
+  },
+  {
+    "baseline_month": "2017-06-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "57547.55"
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "33592.94"
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "54896.21"
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "7419.33"
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "314023.47"
+  },
+  {
+    "baseline_month": "2017-07-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "71672.57"
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "33316.91"
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "76269.55"
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "21328.17"
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "340055.64"
+  },
+  {
+    "baseline_month": "2017-08-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "83729.43"
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "38147.46"
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "81040.14"
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "17464.27"
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "387261.79"
+  },
+  {
+    "baseline_month": "2017-09-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "83486.01"
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "46242.40"
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "90953.51"
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "13876.33"
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "406387.12"
+  },
+  {
+    "baseline_month": "2017-10-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "90788.29"
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "64364.96"
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "103447.03"
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "23750.44"
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "655117.43"
+  },
+  {
+    "baseline_month": "2017-11-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "141085.51"
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Centro-Oeste",
+    "baseline_gmv_brl": "46753.26"
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Nordeste",
+    "baseline_gmv_brl": "76132.56"
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Norte",
+    "baseline_gmv_brl": "16558.96"
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Sudeste",
+    "baseline_gmv_brl": "490554.03"
+  },
+  {
+    "baseline_month": "2017-12-01",
+    "region": "Sul",
+    "baseline_gmv_brl": "96034.38"
+  }
+]

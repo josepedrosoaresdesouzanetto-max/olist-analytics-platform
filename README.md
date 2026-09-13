@@ -2,7 +2,7 @@
 
 **End-to-End Analytics Engineering, Data Quality & Business Intelligence**
 
-Projeto independente de portfólio que transforma dados públicos de e-commerce em uma camada analítica rastreável: ingestão de CSV, API REST e Excel, validação de qualidade, modelo dimensional, métricas reconciliadas e preparação para Power BI.
+Projeto independente de engenharia analítica e BI que transforma dados públicos de e-commerce em uma camada analítica rastreável: ingestão de CSV, API REST e Excel, validação de qualidade, modelo dimensional, métricas reconciliadas e preparação para Power BI.
 
 **Python · SQL · DuckDB · Data Quality · REST API · Excel · Parquet · pytest · Power Query · DAX**
 
@@ -19,7 +19,7 @@ Projeto independente de portfólio que transforma dados públicos de e-commerce 
 | Modelagem | 6 dimensões, 6 fatos, 7 marts e análises SQL de coorte, Pareto e experiência |
 | Validação | 10 reconciliações independentes com CSV/Decimal e testes de duplicação por joins |
 | BI | 33 consultas Power Query tipadas, 15 relacionamentos, DAX, tema e 6 páginas especificadas |
-| Portfólio | Notebook executado, figuras calculadas, relatório executivo, dicionários e guia de entrevista |
+| Documentação | Notebook executado, figuras calculadas, relatório executivo, dicionários técnicos e auditoria |
 
 ## Problema de negócio
 
@@ -173,7 +173,7 @@ database/     warehouse local, fora do Git
 powerbi/      queries M, DAX, modelo, relacionamentos, tema e especificação
 reports/      profiling, qualidade, reconciliação e relatório de negócio
 notebooks/    uma exploração executada, sem lógica de produção
-docs/         arquitetura, dicionários, metodologia e material de portfólio
+docs/         arquitetura, dicionários, metodologia, estudo de caso e auditoria
 ```
 
 ## Recomendações e limitações
@@ -183,7 +183,3 @@ A diferença de satisfação por atraso sugere testar alertas e revisão de praz
 Os dados são históricos e anonimizados, com cobertura limitada de marketplaces e censura no fim do período. A janela conservadora de comparações é fevereiro/2017–julho/2018; ela não prova completude de todos os canais. Não há custos completos para calcular lucro, dados atuais para avaliar a operação presente ou desenho causal para atribuir efeitos. Recorrência é observada na amostra.
 
 Próximas evoluções dependem de novas fontes: semântica operacional validada, transportadoras, custos e histórico mais completo. PostgreSQL e Docker foram opcionais e não foram adicionados sem necessidade.
-
-## Para apresentação profissional
-
-[Case para o site](docs/portfolio_case_study.md) · [Descrição para currículo/LinkedIn](docs/resume_project_description.md) · [38 perguntas de entrevista](docs/interview_guide.md) · [Checkpoint de progresso](docs/progress_checkpoint.md)

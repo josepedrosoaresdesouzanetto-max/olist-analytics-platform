@@ -5,19 +5,22 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     strategy:
       matrix:
         python-version: ['3.11', '3.13']
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
       - run: pip install -e ".[dev]"
       - run: ruff check src tests scripts
+      - run: python -m olist.cli demo
+      - run: python scripts/benchmark_grain.py --orders 100 1000 --repeats 2
       - run: pytest -q --junitxml=reports/tests.xml
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: tests-${{ matrix.python-version }}

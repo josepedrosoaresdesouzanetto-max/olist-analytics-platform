@@ -1,6 +1,6 @@
 # Executive Summary
 
-Projeto independente de portfólio com o dataset público Olist. Execução `504f66ac26ec459e8d5fd1a5448f0d81`.
+Projeto independente de portfólio com o dataset público Olist. Execução `01913ea0a38c4cd18634d6a0f9c11a53`.
 Escopo comercial: pedidos com status final `delivered`, pela data da compra. GMV soma preço dos itens, sem frete; não é receita da plataforma nem lucro.
 
 ## Key Findings

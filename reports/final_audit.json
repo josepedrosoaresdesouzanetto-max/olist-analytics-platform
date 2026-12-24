@@ -1,5 +1,5 @@
 {
-  "run_id": "504f66ac26ec459e8d5fd1a5448f0d81",
+  "run_id": "01913ea0a38c4cd18634d6a0f9c11a53",
   "checks_executed": 132,
   "checks_failed": 0,
   "checks": [
@@ -491,7 +491,7 @@
     {
       "check": "export_rows_pipeline_runs",
       "passed": true,
-      "detail": "(5, 5)"
+      "detail": "(1, 1)"
     },
     {
       "check": "powerquery_pipeline_runs",
@@ -506,7 +506,7 @@
     {
       "check": "export_rows_quality_history",
       "passed": true,
-      "detail": "(15, 15)"
+      "detail": "(5, 5)"
     },
     {
       "check": "powerquery_quality_history",
@@ -641,7 +641,7 @@
     {
       "check": "pytest",
       "passed": true,
-      "detail": "36 tests, 0 skipped, 9.977 seconds"
+      "detail": "40 tests, 0 skipped, 11.120 seconds"
     },
     {
       "check": "git_exclusions",
@@ -656,7 +656,7 @@
     {
       "check": "tracked_file_hygiene",
       "passed": true,
-      "detail": "129 tracked files scanned; 0 findings; no credential values printed"
+      "detail": "133 tracked files scanned; 0 findings; no credential values printed"
     },
     {
       "check": "documentation_links",

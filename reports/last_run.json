@@ -1,8 +1,8 @@
 {
-  "run_id": "504f66ac26ec459e8d5fd1a5448f0d81",
+  "run_id": "01913ea0a38c4cd18634d6a0f9c11a53",
   "status": "SUCCESS_WITH_WARNINGS",
   "raw_rows": 1550922,
   "checks": 72,
   "checks_failed": 11,
-  "duration_seconds": 21.672082400000022
+  "duration_seconds": 20.028545799999847
 }

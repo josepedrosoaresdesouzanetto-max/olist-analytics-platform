@@ -28,7 +28,7 @@ Critical gates fail transactions. Diagnostic anomalies preserve rows and carry e
 
 **Status:** accepted.
 
-Desktop not found in PATH, default install location or running processes. Deliver CSV/Parquet, exact typed M imports, relationships, DAX, JSON theme and six-page specification; no fake PBIX.
+Version import contracts, typed M queries, DAX, relationships and the visual specification alongside SQL. Verify exported headers and column references automatically. Rendering and native formula execution still require Desktop validation.
 
 ## ADR-006: Financial basis
 

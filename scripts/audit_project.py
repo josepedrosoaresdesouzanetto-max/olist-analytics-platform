@@ -20,10 +20,10 @@ def audit(root: Path) -> dict:
 
     verify_manifest(root)
     record("immutable_raw", True, "All nine files match the source manifest SHA-256 hashes")
-    pointer = json.loads((root / "data/processed/latest.json").read_text())
+    pointer = json.loads((root / "data/processed/latest.json").read_text(encoding="utf-8"))
     export = root / pointer["path"]
     with duckdb.connect(str(root / "database/analytics.duckdb"), read_only=True) as connection:
-        schema = json.loads((export / "schema.json").read_text())
+        schema = json.loads((export / "schema.json").read_text(encoding="utf-8"))
         for table, columns in schema.items():
             names = [r[0] for r in connection.execute(f"DESCRIBE {table}").fetchall()]
             record("schema_" + table, names == [c["column"] for c in columns], f"{len(columns)} columns")
@@ -41,7 +41,7 @@ def audit(root: Path) -> dict:
                     fields == names,
                     "M type mapping matches exported columns; native M execution remains external",
                 )
-        relationships = json.loads((root / "powerbi/relationships.json").read_text())
+        relationships = json.loads((root / "powerbi/relationships.json").read_text(encoding="utf-8"))
         for rel in relationships:
             parent, pk, child, fk = (rel[k] for k in ("one_table", "one_column", "many_table", "many_column"))
             unique = connection.execute(f"SELECT count(*)=count(DISTINCT {pk}) FROM {parent}").fetchone()[0]
@@ -99,7 +99,9 @@ def audit(root: Path) -> dict:
         "Excel metadata explicitly excludes real Olist targets",
     )
     workbook.close()
-    reconciliation = json.loads((root / "reports/data_quality/reconciliation.json").read_text())
+    reconciliation = json.loads(
+        (root / "reports/data_quality/reconciliation.json").read_text(encoding="utf-8")
+    )
     record(
         "independent_controls",
         len(reconciliation) == 10 and all(r["passed"] for r in reconciliation),

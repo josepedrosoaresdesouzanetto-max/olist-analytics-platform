@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 352" width="1120" height="352" role="img">
+<title>Olist · GMV entregue no histórico e série mensal comparável</title>
+<rect width="1120" height="352" rx="20" fill="#081c2c"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="42" y="51" font-size="17" font-weight="700" fill="#5be2ce" text-anchor="start" letter-spacing="2">OLIST   /   E-COMMERCE</text>
+<text x="42" y="125" font-size="46" font-weight="700" fill="#f2f8ff" text-anchor="start" letter-spacing="-1">R$ 13.221.498,11</text>
+<text x="43" y="164" font-size="22" font-weight="500" fill="#aac2d6" text-anchor="start" letter-spacing="0">Valor dos itens entregues, sem frete</text>
+<text x="43" y="210" font-size="22" font-weight="500" fill="#f2f8ff" text-anchor="start" letter-spacing="0">96.478 pedidos entregues</text>
+<rect x="43" y="245" width="397" height="1" fill="#335164" rx="0"/>
+<text x="43" y="286" font-size="25" font-weight="600" fill="#ffc89b" text-anchor="start" letter-spacing="0">+4,48% com a junção direta</text>
+<text x="43" y="319" font-size="18" font-weight="500" fill="#aac2d6" text-anchor="start" letter-spacing="0">Diferença de cálculo no histórico completo</text>
+<text x="545" y="52" font-size="17" font-weight="700" fill="#5be2ce" text-anchor="start" letter-spacing="2">GMV MENSAL   /   R$ MIL</text>
+<rect x="602" y="267.0" width="482" height="1" fill="#375365" rx="0"/>
+<text x="592" y="273.0" font-size="16" font-weight="500" fill="#aac2d6" text-anchor="end" letter-spacing="0">0</text>
+<rect x="602" y="183.0" width="482" height="1" fill="#375365" rx="0"/>
+<text x="592" y="189.0" font-size="16" font-weight="500" fill="#aac2d6" text-anchor="end" letter-spacing="0">500</text>
+<rect x="602" y="99.0" width="482" height="1" fill="#375365" rx="0"/>
+<text x="592" y="105.0" font-size="16" font-weight="500" fill="#aac2d6" text-anchor="end" letter-spacing="0">1000</text>
+<rect x="606.0" y="227.65" width="18" height="39.35" fill="#80baff" rx="3"/>
+<rect x="632.7" y="206.65" width="18" height="60.35" fill="#80baff" rx="3"/>
+<rect x="659.4" y="209.77" width="18" height="57.23" fill="#80baff" rx="3"/>
+<rect x="686.1" y="184.79000000000002" width="18" height="82.21" fill="#80baff" rx="3"/>
+<rect x="712.8" y="196.12" width="18" height="70.88" fill="#80baff" rx="3"/>
+<rect x="739.5" y="186.09" width="18" height="80.91" fill="#80baff" rx="3"/>
+<rect x="766.2" y="173.81" width="18" height="93.19" fill="#80baff" rx="3"/>
+<rect x="792.9" y="164.95999999999998" width="18" height="102.04" fill="#80baff" rx="3"/>
+<rect x="819.6" y="158.09" width="18" height="108.91" fill="#80baff" rx="3"/>
+<rect x="846.3" y="101.06" width="18" height="165.94" fill="#80baff" rx="3"/>
+<rect x="873.0" y="145.03" width="18" height="121.97" fill="#80baff" rx="3"/>
+<rect x="899.7" y="111.66" width="18" height="155.34" fill="#5be2ce" rx="3"/>
+<rect x="926.4" y="128.16" width="18" height="138.84" fill="#5be2ce" rx="3"/>
+<rect x="953.0999999999999" y="106.84" width="18" height="160.16" fill="#5be2ce" rx="3"/>
+<rect x="979.8" y="103.44999999999999" width="18" height="163.55" fill="#5be2ce" rx="3"/>
+<rect x="1006.5" y="102.77000000000001" width="18" height="164.23" fill="#5be2ce" rx="3"/>
+<rect x="1033.2" y="123.18" width="18" height="143.82" fill="#5be2ce" rx="3"/>
+<rect x="1059.9" y="121.18" width="18" height="145.82" fill="#5be2ce" rx="3"/>
+<text x="606" y="302" font-size="17" font-weight="500" fill="#aac2d6" text-anchor="start" letter-spacing="0">fev/17</text>
+<text x="900" y="302" font-size="17" font-weight="500" fill="#aac2d6" text-anchor="start" letter-spacing="0">jan/18</text>
+<text x="1080" y="302" font-size="17" font-weight="500" fill="#aac2d6" text-anchor="end" letter-spacing="0">jul/18</text>
+</g>
+</svg>

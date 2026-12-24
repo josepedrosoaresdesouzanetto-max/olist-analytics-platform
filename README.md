@@ -1,14 +1,25 @@
 # Olist Analytics Platform
 
-**End-to-End Analytics Engineering, Data Quality & Business Intelligence**
+Quanto uma junção de tabelas pode inflar as vendas? No histórico público da Olist, somar os itens depois de cruzá-los com os pagamentos elevaria o valor em **R$ 592.465,57**. O pipeline separa itens, pagamentos e avaliações por pedido e confere o resultado com os CSVs originais.
 
-Projeto independente de engenharia analítica e BI que transforma dados públicos de e-commerce em uma camada analítica rastreável: ingestão de CSV, API REST e Excel, validação de qualidade, modelo dimensional, métricas reconciliadas e preparação para Power BI.
+[![Qualidade e testes](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml)
 
-**Python · SQL · DuckDB · Data Quality · REST API · Excel · Parquet · pytest · Power Query · DAX**
+![GMV entregue no histórico e série mensal de fevereiro de 2017 a julho de 2018](docs/assets/gmv.svg)
 
-[![CI](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml)
+[Estudo do erro e benchmark](docs/granularidade.md) · [Arquitetura](docs/architecture.md) · [Conclusões](reports/business/executive_summary.md) · [Auditoria](docs/final_audit.md)
 
-> Não representa trabalho contratado pela Olist. As análises usam seu dataset público histórico. O pacote Power BI contém dados, modelo, importações, DAX e especificação; não inclui um PBIX construído e validado no Desktop.
+## Demonstração sem baixar a base
+
+Na raiz do projeto, com Python 3.11 ou superior em um ambiente virtual, execute os comandos abaixo.
+
+```sh
+python -m pip install -e .
+python -m olist.cli demo
+```
+
+A demonstração roda o pipeline com uma amostra sintética temporária. A junção direta resulta em R$ 500 e a soma correta em R$ 350. A diferença ilustra um erro de cálculo. O [estudo completo](docs/granularidade.md) mostra como reproduzir a comparação no histórico.
+
+Projeto independente com Python, SQL e DuckDB. A fonte é o [dataset público da Olist](DATA_LICENSE.md). A exportação para Power BI inclui consultas M, medidas DAX e especificação visual. A validação nativa no Desktop permanece pendente.
 
 ## Visão geral
 
@@ -125,7 +136,7 @@ Preparação para **Executive Overview, Sales Performance, Customer Experience, 
 - [Medidas DAX](powerbi/dax_measures.md), incluindo contexto explícito por itens, SLA e cenário isolado
 - [Especificação visual](powerbi/dashboard_specification.md) e [tema JSON](powerbi/theme/olist.json)
 
-Power BI Desktop não estava disponível no ambiente. Dados e contratos foram executados/validados localmente; M, DAX e montagem visual ainda exigem validação no Desktop. Não há PBIX ou screenshots nativos fictícios.
+O comando `python -m olist.cli verify` confere os arquivos de entrada contra os cabeçalhos esperados pelo Power Query. A auditoria também valida as chaves do modelo. A execução nativa de M e DAX e a montagem do PBIX dependem do Power BI Desktop.
 
 ## Como executar
 
@@ -143,6 +154,7 @@ Ative o ambiente com `.venv\Scripts\Activate.ps1` no PowerShell ou `source .venv
 python -m pip install -e ".[dev]"
 python -m olist.cli download
 python -m olist.cli pipeline
+python -m olist.cli verify
 python -m pytest
 python -m ruff check src tests scripts
 ```
@@ -157,7 +169,7 @@ Para reconstruir a figura: `python scripts/build_figures.py`. Para explorar o no
 
 ## Testes e CI
 
-A suíte local atual possui **36 testes aprovados**. Exercita schema drift, precisão numérica, API/cache, fórmulas Excel, chaves, ranges, integridade, joins com múltiplos filhos, limite de dia do SLA, idempotência e rollback. Dez controles independentes reconciliam CSV/Decimal com o modelo, e os marts reconciliam GMV sem duplicação.
+A suíte local atual possui **40 testes aprovados**. Exercita schema drift, precisão numérica, API/cache, fórmulas Excel, chaves, ranges, integridade, joins com múltiplos filhos, limite de dia do SLA, idempotência e rollback. Dez controles independentes reconciliam CSV/Decimal com o modelo, e os marts reconciliam GMV sem duplicação.
 
 GitHub Actions executa lint e fixtures sintéticas em Python 3.11 e 3.13, sem credenciais nem download do dataset completo. Os testes que exigem o warehouse real são explicitamente pulados no CI e executados localmente após o pipeline. [Workflow](.github/workflows/tests.yml) · [Reconciliação](reports/data_quality/reconciliation.json) · [Auditoria final: 132 verificações aprovadas](docs/final_audit.md).
 
@@ -182,4 +194,4 @@ A diferença de satisfação por atraso sugere testar alertas e revisão de praz
 
 Os dados são históricos e anonimizados, com cobertura limitada de marketplaces e censura no fim do período. A janela conservadora de comparações é fevereiro/2017–julho/2018; ela não prova completude de todos os canais. Não há custos completos para calcular lucro, dados atuais para avaliar a operação presente ou desenho causal para atribuir efeitos. Recorrência é observada na amostra.
 
-Próximas evoluções dependem de novas fontes: semântica operacional validada, transportadoras, custos e histórico mais completo. PostgreSQL e Docker foram opcionais e não foram adicionados sem necessidade.
+Próximas evoluções dependem de novas fontes: semântica operacional validada, transportadoras, custos e histórico mais completo.

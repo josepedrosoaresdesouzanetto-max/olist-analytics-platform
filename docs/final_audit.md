@@ -1,16 +1,16 @@
 # Auditoria final
 
-Auditoria local em 09/09/2026, após retomada do checkpoint, sem reconstruir componentes concluídos.
+Execução local em 24/12/2026, com Python 3.13.5, DuckDB 1.4.4 e os nove CSVs do manifesto.
 
 ## Execução e evidências
 
 | Controle | Resultado |
 |---|---|
-| Pipeline completo | `504f66ac26ec459e8d5fd1a5448f0d81`, `SUCCESS_WITH_WARNINGS`, 21,67 segundos |
+| Pipeline completo | `01913ea0a38c4cd18634d6a0f9c11a53`, `SUCCESS_WITH_WARNINGS`, 20,03 segundos |
 | Registros brutos | 1.550.922, dos nove CSVs, preservados com SHA-256 |
 | Qualidade | 72 regras; 11 com ocorrências; zero falha crítica |
-| Suíte completa local | 36 testes aprovados em 10,02 segundos; zero falha |
-| Lint e dependências | Ruff aprovado; `pip check` sem dependências incompatíveis |
+| Suíte completa local | 40 testes aprovados, sem falhas ou testes omitidos |
+| Análise de código | Ruff aprovado em src, scripts e tests |
 | Reconciliação | Dez controles independentes CSV/Decimal aprovados |
 | Auditoria automatizada | 132 verificações aprovadas; zero falha |
 | Notebook | Dez células de código executadas, sem erro |
@@ -35,10 +35,6 @@ O score 99,9148/100 é uma média documentada de aprovação de regras, não uma
 
 O `.gitignore` exclui CSVs brutos, banco DuckDB, exports volumosos, quarentena, logs, ambientes e credenciais. A inspeção automatizada dos arquivos versionados não encontrou tokens nos padrões verificados nem arquivos acima de 10 MB. Isso descreve o alcance da inspeção, sem prometer detecção universal de secrets.
 
-O workflow versionado executa lint e fixtures em Python 3.11 e 3.13. A [execução 34407724789](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/runs/34407724789), do commit `4a8a7dc`, terminou com sucesso nos dois ambientes: **23 testes aprovados e 13 pulados por ambiente**, além de lint aprovado. Os 13 testes dependentes do warehouse real passaram localmente. O repositório está público e seu acesso sem autenticação retornou HTTP 200. Execuções de commits posteriores ficam registradas no [GitHub Actions](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml).
+O [workflow](../.github/workflows/tests.yml) testa a demonstração sem rede, a reconciliação em duas escalas pequenas e a suíte com dados sintéticos no Python 3.11 e 3.13. Os testes do conjunto completo dependem do banco local. Veja o [histórico do CI](https://github.com/josepedrosoaresdesouzanetto-max/olist-analytics-platform/actions/workflows/tests.yml).
 
-A preparação Power BI foi auditada quanto a contratos e referências. **A execução nativa de M/DAX e a montagem do PBIX permanecem pendentes exclusivamente da disponibilidade de Power BI Desktop.** A figura publicada foi calculada com Python. O [guia Power BI](powerbi_guide.md) documenta importação, relacionamentos, medidas, páginas e verificações finais no Desktop.
-
-## Reprodução
-
-Após executar o pipeline e a suíte, rode `python scripts/audit_project.py`. A auditoria completa requer os dados locais, exportações e notebook; não é substituída pelo CI de fixtures. Os tempos registrados são observações desta máquina e desta execução, não benchmarks comparáveis entre ambientes.
+A verificação de M e DAX é estática. O [guia Power BI](powerbi_guide.md) cobre a montagem e a validação no Desktop. A [comparação de granularidade](granularidade.md) documenta o cálculo do erro e os limites do ensaio de escala.

@@ -1,6 +1,6 @@
 # Montagem do relatório no Power BI Desktop
 
-O ambiente não tinha Power BI Desktop em execução ou na instalação padrão. Por isso, o PBIX nativo não foi produzido nem testado. O repositório fornece dados processados reais e instruções completas de implementação; a sintaxe Power BI passou por revisão estática, sem execução nativa.
+Após o pipeline, execute `python -m olist.cli verify` para conferir os CSVs e `python scripts/audit_project.py` para validar as relações e referências. Esses controles estáticos antecedem a validação nativa de M e DAX no Power BI Desktop. O projeto não inclui PBIX validado.
 
 1. Execute o pipeline e abra `data/processed/latest.json`. Ele aponta para uma única pasta de execução bem-sucedida. Importe somente essa versão dos dados.
 2. Crie um relatório em branco. Em **Transformar dados → Gerenciar parâmetros → Novo parâmetro**, crie `pDataFolder`, tipo Texto, com o caminho absoluto da pasta da execução, incluindo a barra final. Os arquivos de código não dependem do caminho da máquina original.
